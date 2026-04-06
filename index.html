@@ -1,14 +1,40 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Monitoramento de Consumo de Energia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <header>
+        <h1>Painel de Monitoramento de Consumo de Energia</h1>
+        <button id="theme-toggle">Alternar Tema</button>
+    </header>
+    <main>
+        <div class="dashboard">
+            <div class="card">
+                <h2>Consumo Atual</h2>
+                <p id="consumo-atual">-- kWh</p>
+            </div>
+            <div class="card">
+                <h2>Pico de Consumo</h2>
+                <p id="pico-consumo">-- kWh</p>
+            </div>
+            <div class="card">
+                <h2>Economia de Energia</h2>
+                <p id="economia-energia">-- %</p>
+            </div>
+            <div class="card chart">
+                <h2>Consumo ao Longo do Tempo</h2>
+                <canvas id="consumo-chart"></canvas>
+            </div>
+        </div>
+    </main>
+    <script src="main.js"></script>
 </body>
 </html>

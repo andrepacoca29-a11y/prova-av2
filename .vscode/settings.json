@@ -1,3 +1,8 @@
 {
-  "IDX.agenticWorkspace": true
+  "IDX.agenticWorkspace": true,
+  "files.associations": {
+        // extension name : html
+        "*.ejs": "html",
+        "*.js": "html"
+    }
 }

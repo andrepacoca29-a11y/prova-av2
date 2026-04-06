@@ -1,1 +1,106 @@
-/* Add styles here */
+:root {
+    --primary-color: #0D1B2A;
+    --secondary-color: #1B263B;
+    --accent-color: #415A77;
+    --text-color: #E0E1DD;
+    --card-background: #1B263B;
+    --shadow-color: rgba(0, 0, 0, 0.5);
+
+    --font-family: 'Roboto', sans-serif;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px), 
+                      linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+body.dark-mode {
+    --primary-color: #F0F0F0;
+    --secondary-color: #FFFFFF;
+    --accent-color: #415A77;
+    --text-color: #333333;
+    --card-background: #FFFFFF;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    font-size: 2.5em;
+    font-weight: 700;
+    text-shadow: 0 0 10px var(--accent-color);
+}
+
+#theme-toggle {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#theme-toggle:hover {
+    background-color: #5A7D9A;
+}
+
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--card-background);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px var(--shadow-color);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px var(--shadow-color);
+}
+
+.card h2 {
+    margin-top: 0;
+    font-size: 1.5em;
+    color: var(--accent-color);
+}
+
+.card p {
+    font-size: 2em;
+    font-weight: 300;
+    margin: 10px 0 0;
+}
+
+.chart {
+    grid-column: 1 / -1;
+    height: 350px; /* Altura FIXA para conter o gráfico */
+    position: relative;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2em;
+    }
+
+    .card p {
+        font-size: 1.5em;
+    }
+}
