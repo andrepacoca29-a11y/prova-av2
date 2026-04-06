@@ -57,6 +57,38 @@ h1 {
     background-color: #5A7D9A;
 }
 
+.settings {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.settings label {
+    font-weight: 700;
+}
+
+.settings input {
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid var(--accent-color);
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+}
+
+.settings button {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    border: none;
+    padding: 5px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.settings button:hover {
+    background-color: #5A7D9A;
+}
 
 .dashboard {
     display: grid;

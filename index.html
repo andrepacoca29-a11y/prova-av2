@@ -16,6 +16,11 @@
         <button id="theme-toggle">Alternar Tema</button>
     </header>
     <main>
+        <div class="settings">
+            <label for="kwh-price">Preço do kWh (R$):</label>
+            <input type="number" id="kwh-price" step="0.01" value="0.75">
+            <button id="update-price">Atualizar</button>
+        </div>
         <div class="dashboard">
             <div class="card">
                 <h2>Consumo Atual</h2>
@@ -28,6 +33,10 @@
             <div class="card">
                 <h2>Economia de Energia</h2>
                 <p id="economia-energia">-- %</p>
+            </div>
+            <div class="card">
+                <h2>Custo Estimado</h2>
+                <p id="custo-estimado">R$ --</p>
             </div>
             <div class="card chart">
                 <h2>Consumo ao Longo do Tempo</h2>
